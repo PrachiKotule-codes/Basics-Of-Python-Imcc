@@ -18,3 +18,12 @@
 # print(s2.name)
 # print(s2.age)
 
+# Method
+# A function defined inside a class is called a method.
+# When we write s1.display(), Python automatically sends the s1 object to the method. We need self to receive that object.
+class Student:
+    def display(self):
+        print("Hello")
+
+s1 = Student()
+s1.display()
