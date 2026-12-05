@@ -8,3 +8,13 @@
 
 # s1.name = "Prachi"
 # s1.age = 21
+
+# s2.name = "Rohan"
+# s2.age = "23"
+
+# print(s1.name)
+# print(s1.age)
+
+# print(s2.name)
+# print(s2.age)
+
