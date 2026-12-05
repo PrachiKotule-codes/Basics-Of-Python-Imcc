@@ -17,3 +17,22 @@
 #         if marks > 30:
 #             print("Pass")
 
+#         else:
+#             print("Fail")
+
+# Student.chk_marks(75) 
+
+
+        
+# Exam Program
+class Student:
+    college = "IMCC"
+
+    def __init__(self , name , marks):
+        self.name = name
+        self.marks = marks
+
+    def display(self):
+        print("Name:" ,self.name)
+        print("Marks:" , self.marks)
+
