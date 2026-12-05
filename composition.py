@@ -16,3 +16,12 @@ class Student:
         self.address = address
 
     def display_Student(self):
+        print("Name:" ,self.name)
+        self.address.display_Address()
+
+a1 = Address("Rahul" , "Maharashtra")
+
+s1 = Student("Rahul" , a1)
+
+s1.display_Student()    
+
