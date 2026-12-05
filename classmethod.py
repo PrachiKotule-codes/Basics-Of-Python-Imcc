@@ -36,3 +36,21 @@ class Student:
         print("Name:" ,self.name)
         print("Marks:" , self.marks)
 
+    @classmethod
+    def display_college(cls):
+        print("College:" , cls.college)
+
+    @staticmethod
+    def chk_marks(marks):
+
+        if marks >= 40:
+            print("Pass")
+
+        else:
+            print("Fail")
+
+s1 = Student("Prachi" , 60)
+
+s1.display()
+Student.display_college()
+Student.chk_marks(60) 
