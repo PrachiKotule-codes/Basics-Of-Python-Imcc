@@ -36,3 +36,41 @@
 # else:
 #     print("fail")
 
+# # Using For Loop 
+# # # Print Hello 10 times
+
+# for i in range(10):
+#     print("Hello")
+
+# # Print numbers from 1 to 5 using for loop
+# # it is 6 beacuse it starts count from 0 1 2 3 4 5
+
+# for i in range(6):
+#     print(i)
+
+# # Functions by calling function
+# # def used for creating function greet is a function
+# def greet():  
+#     print ("Hello")
+# # we call function using greet()
+# greet()
+
+# # Calling Function by taking input 
+# def greet(name):
+#     print("hello", name)
+
+# greet("Prachi")
+# greet("Rohan")
+
+# # Function that returns a value
+# def add(a , b):
+#     return a + b
+
+# result = add(10 , 20)
+# print(result)
+
+# # Practice Program 1: Calculate student marks
+# name = input("Enter student name : ")
+# marks = int(input("Enter Marks: "))
+
+# if marks >= 40:
