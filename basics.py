@@ -74,3 +74,41 @@
 # marks = int(input("Enter Marks: "))
 
 # if marks >= 40:
+#     print("Pass")
+
+# else:
+#     print("Fail")
+
+# Practice Program 2 — Age calculator
+# name = input("Enter Your Name: ")
+# age = int(input("Enterv your Age: "))
+
+# print(age + 5)
+
+# Practice Program 3 — Even or odd
+
+# num = int(input("Enter Number : "))
+
+# if num % 2 == 0:
+#     print("Even")
+# else:
+#     print("Odd")
+
+# Practice Program 4 — Multiplication table
+
+# num = int(input("Enter Table : "))
+
+# for i in range(1,11):
+#     print(num*i)
+
+# Practice Program 5 — Function
+# def add(a , b):
+#     return a + b
+
+# n1 = int(input("Enter Number 1 : "))
+# n2 = int(input("Enter Number 2 : "))
+
+# result = add(n1 , n2)
+
+# print("Addition is : ", result)
+
