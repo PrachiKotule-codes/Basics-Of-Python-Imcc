@@ -91,3 +91,31 @@
 # 5. Do not allow a negative balance.
 # 6. Create one object with an initial balance of ₹10,000.
 # 7. Update the balance to ₹15,000 and display it.
+
+class Bankaccount:
+    def __init__(self , balance):
+        self.__balance = balance
+
+    def get_balance(self):
+        return self.__balance
+
+    def set_balance(self , balance):
+        if balance >= 10000:
+            self.balance = balance
+        else:
+            print("Invalid Balance!")
+
+b1 = Bankaccount(25000)
+
+print("Current Balance:", b1.get_balance())
+
+b1.set_balance(25000)
+print("Upadted Balance:" , b1.get_balance())
+
+
+        
+     
+
+
+
+     
