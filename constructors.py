@@ -32,3 +32,37 @@
 #         self.salary = salary
 #         pass
 
+# e1 = Employee(101, "Prachi", 25000)
+
+# print("Employee ID :", e1.emp_id)
+# print("Employee name :", e1.name)
+# print("Employee salary :",e1.salary)
+
+# Practice Program : 2
+# Question: Create a class called Book.
+
+# class Book:
+#     def __init__(self, title , author , price):
+#         self.title = title
+#         self.author = author
+#         self.price = price
+#         pass
+
+# b1 = Book("Python Baiscs", "James", 450)
+# b2 = Book("Data Structures", "Robert", 500)
+
+# print("Book Title: ", b1.title)
+# print("Book author: ", b1.author)
+# print("Book Price: ", b1.price)
+
+# print("\nBook Title: ", b2.title)
+# print("Book author: ", b2.author)
+# print("Book Price: ", b2.price)
+
+
+# Question: Create a class called Mobile with the following requirements:
+# By suing display no constructor
+# class Mobile:
+#     def display(self):
+#         print("Mobile Brand:", self.brand)
+#         print("Mobile Model:", self.model)
