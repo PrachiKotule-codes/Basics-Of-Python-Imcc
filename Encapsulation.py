@@ -60,3 +60,34 @@
 
 # Create a class called Employee with a private attribute salary. Implement getter and setter methods to access and update the salary. Create an object and demonstrate both methods.
 # class Employee:
+#     def __init__(self , salary):
+#         self.__salary = salary
+
+#     def get_salary(self):
+#         return self.__salary
+
+#     def set_salary(self , salary):
+        
+
+#         if salary >= 0 :
+#                self.__salary = salary
+#         else: 
+#             print("Invalid salary!")
+     
+# e1 = Employee(25000)
+
+# print("Salary:" , e1.get_salary())
+
+# e1.set_salary(30000)
+
+# print("updated salary:" , e1.get_salary())
+        
+# Create a class called BankAccount.
+# Requirements:
+# 1. Create a private attribute __balance.
+# 2. Initialize it using a constructor.
+# 3. Create a getter method called get_balance().
+# 4. Create a setter method called set_balance().
+# 5. Do not allow a negative balance.
+# 6. Create one object with an initial balance of ₹10,000.
+# 7. Update the balance to ₹15,000 and display it.
