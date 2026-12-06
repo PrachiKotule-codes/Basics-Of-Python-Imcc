@@ -100,3 +100,35 @@
 # print("Brand: ", m1.brand)
 # print("Book Model: ", m1.model)
 # print("Book Price: ", m1.price)
+
+# print("\nBrand: ", m2.brand)
+# print("Model: ", m2.model)
+# print("Price: ", m2.price)
+
+
+# # Question: Create a class called Product.
+
+# Requirements:
+# 1. Create a constructor using __init__().
+# 2. Accept three parameters: product_id, name, and price.
+# 3. Initialize all attributes using self.
+# 4. Create a method called display() to display product details.
+# 5. Create two objects and call the display method for both.
+
+# class Product:
+#      def __init__(self , product_id , name , price):
+#           self.product_id = product_id
+#           self.name = name
+#           self.price = price
+
+#      def display(self):
+#           print("Product_ID =", self.product_id)
+#           print("Name = " , self.name)
+#           print("Price = " , self.price)
+
+# p1 = Product(101, "Laptop" , 5500)
+# p2 = Product(102, "Keyboard" , 1500)
+
+# p1.display()
+# print()
+# p2.display()
