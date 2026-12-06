@@ -66,3 +66,37 @@
 #     def display(self):
 #         print("Mobile Brand:", self.brand)
 #         print("Mobile Model:", self.model)
+#         print("Mobile Price:", self.price)
+
+# m1 = Mobile()
+# m2 = Mobile()
+
+# m1.brand = "Samsumg"
+# m1.model = "Galaxy S23"
+# m1.price = 65000
+
+# m2.brand = "Apple"
+# m2.model = "I Phone 16"
+# m2.price = 75000
+
+
+# m1.display()
+# print()
+# m2.display()
+
+
+# By using constructor
+
+# class Mobile:
+#      def __init__(self, brand , model , price):
+#          self.brand = brand
+#          self.model = model
+#          self.price = price
+#          pass
+
+# m1 = Mobile("Samsung", "Galaxy S23", 65000)
+# m2 = Mobile("Apple", "I phone 17", 75000)
+
+# print("Brand: ", m1.brand)
+# print("Book Model: ", m1.model)
+# print("Book Price: ", m1.price)
