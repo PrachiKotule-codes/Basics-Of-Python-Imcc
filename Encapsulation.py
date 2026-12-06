@@ -29,3 +29,34 @@
 # print("Updated name:" , s1.get_name())
 
 # Imagine a bank account.
+# You have ₹50,000.
+# You don't want anybody to set your balance to a negative amount.
+# So, we can add a condition inside our setter.
+
+# class BankAccount:
+#      def __init__(self , balance):
+#           self.__balance = balance
+
+#      def get_balance(self):
+#           return self.__balance
+
+#      def set_balance(self , balance):
+
+#           if balance >= 0:
+#                self.__balance = balance
+#                print("Balance Updated Successfully !")
+#           else:
+#                print("Invalid Balance !")
+
+# b1 = BankAccount(50000)
+
+# print("Current amount: " ,b1.get_balance())
+
+# b1.set_balance(60000)
+
+# print("New balance", b1.get_balance())
+
+# b1.set_balance(-10000)
+
+# Create a class called Employee with a private attribute salary. Implement getter and setter methods to access and update the salary. Create an object and demonstrate both methods.
+# class Employee:
