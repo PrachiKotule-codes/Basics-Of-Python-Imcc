@@ -20,3 +20,14 @@ class Student:
 
         self.marks = marks
 
+try:            
+
+    s1 = Student("Prachi", 80)
+
+    s1.set_marks(150)
+    print("Name:" , s1.name)
+    print("Marks:" , s1.marks)
+
+except ValueError as e:
+    print("Error: ", e)
+
