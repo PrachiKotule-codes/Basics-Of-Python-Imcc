@@ -18,3 +18,23 @@ class Student:
          
          elif marks >= 60:
               return "B"
+
+         elif marks >= 50:
+              return "C"
+
+         elif marks >= 40:
+
+              return "D"
+
+         else:
+              return "Fail!"
+
+                      
+
+    def display(self):
+            print("Roll NO:" , self.rollno )
+            print("Name:" , self.name)
+            print("Marks:" , self.get_marks())
+            print("Grades:" , self.calculate_grade())
+
+    def get_marks(self):
