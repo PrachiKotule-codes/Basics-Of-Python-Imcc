@@ -38,3 +38,22 @@ class Student:
             print("Grades:" , self.calculate_grade())
 
     def get_marks(self):
+         return self.__marks
+
+    def set_marks(self , marks):
+         self.__marks = marks
+        
+
+
+s1 = Student(101, "Aditi", 85)
+# print("Original Marks:" , s1.get_marks())
+
+# s1.set_marks(90)
+# print("Updated Marks:", s1.get_marks())
+
+# s2 = Student(102, "Rohan", 80)
+
+s1.display()
+# print()
+# s2.display()
+
