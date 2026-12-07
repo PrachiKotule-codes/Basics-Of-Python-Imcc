@@ -28,3 +28,16 @@ class Employee:
     def display(self):
         print("Name:" , self.name)
         print("Salary:" , self.salary)
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           
+class Manager(Employee):
+    def __init__(self  , name , salary ,bonus):
+        super().__init__(name, salary)
+        self.bonus = bonus
+
+    def display_Manager(self):
+        super().display()
+        print("Bonus:", self.bonus)
+
+e1 = Manager("Prachi" , 25000 , 7000)
+
+e1.display_Manager()
